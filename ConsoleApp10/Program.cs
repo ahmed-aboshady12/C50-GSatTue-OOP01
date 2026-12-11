@@ -33,6 +33,12 @@ namespace ConsoleApp10
             //b) How can private fields and public properties improve this design?
             //  عن طريق ان نغير القيم ل برايفت و نحدد حد للاستخدام الي هو نحدد قيم معيده او نمنع عن ناس و نلغي حاجات و كدا
             #endregion
-    }
+            DeliveryAddress d1 = new DeliveryAddress("Damanhour", "shazly", 15);
+            Console.WriteLine(d1.getFullAdress());
+            DeliveryAddress d2 = d1;
+            d2.city = "Alex";
+            d2.BuildingNumber = 1;
+            Console.WriteLine(d2.getFullAdress());
+        }
     }
 }
